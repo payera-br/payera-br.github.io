@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velum — Bíblia Sagrada Offline · Holy Bible · Santa Biblia</title>
+<meta name="description" content="Um santuário editorial para ler, estudar e contemplar as Escrituras 100% offline, sem anúncios, em Português, Inglês e Espanhol.">
+<meta property="og:title" content="Velum — Bíblia Sagrada Offline">
+<meta property="og:description" content="66 livros 100% offline, 3 temas editoriais, estudo contextual e cartões PNG para Stories. Zero anúncios.">
+<meta property="og:image" content="https://payera-br.github.io/velum/assets/feature-graphic-1024x500.png">
+<link rel="icon" href="assets/icon-512.png">
+<style>
+:root{--bg:#FAF7F0;--surface:#FFFFFF;--elev:#F3EDE1;--ink:#1E1A15;--muted:#645A4C;--gold:#9C6E2E;--gold-lt:#D9B26F;--obs:#171411;--border:#E5DBC6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.serif{font-family:Georgia,"Times New Roman",serif}
+header{max-width:1040px;margin:0 auto;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:40px;height:40px;border-radius:11px;border:1px solid rgba(156,110,46,.4)}
+.brand span{font-family:Georgia,serif;font-size:1.35rem;font-weight:600;letter-spacing:.02em}
+.lang-pills{display:flex;gap:6px}
+.lang-btn{background:var(--elev);border:1px solid var(--border);color:var(--muted);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer;letter-spacing:.08em}
+.lang-btn.active{background:var(--obs);color:var(--gold-lt);border-color:var(--gold)}
+.hero{max-width:1040px;margin:12px auto 40px;padding:0 22px}
+.hero-card{background:radial-gradient(circle at 80% 18%,rgba(217,178,111,.22),transparent 55%),linear-gradient(145deg,#211C16,#12100E);color:#F7F1E5;border-radius:30px;padding:48px 36px;border:1px solid rgba(217,178,111,.32);display:grid;grid-template-columns:1.25fr .95fr;gap:36px;align-items:center}
+@media(max-width:820px){.hero-card{grid-template-columns:1fr;padding:34px 24px}}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold-lt);text-transform:uppercase}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.14;font-weight:400;margin:14px 0 18px;color:#FAF5EA}
+.hero p{color:#CFC4B0;font-size:1.06rem;margin:0 0 28px;max-width:520px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-gold{display:inline-flex;align-items:center;gap:10px;background:var(--gold-lt);color:#1A150E;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;font-size:.95rem}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;color:#F2E7D2;text-decoration:none;border:1px solid rgba(217,178,111,.4);padding:13px 20px;border-radius:999px;font-size:.92rem}
+.hero-art{border-radius:20px;overflow:hidden;border:1px solid rgba(217,178,111,.35);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-art img{width:100%;display:block}
+.section{max-width:1040px;margin:0 auto 56px;padding:0 22px}
+.sec-head{margin-bottom:24px}
+.sec-head h2{font-family:Georgia,serif;font-size:1.95rem;font-weight:400;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:24px}
+.card h3{font-family:Georgia,serif;font-size:1.22rem;font-weight:600;margin:0 0 8px}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+@media(max-width:640px){.themes{grid-template-columns:1fr}}
+.swatch{border-radius:18px;padding:20px;border:1px solid var(--border)}
+.sw-light{background:#FAF7F0;color:#1E1A15}
+.sw-sepia{background:#F2E7D3;color:#2C2117;border-color:#D8C5A3}
+.sw-dark{background:#0E0E11;color:#ECE6DA;border-color:#2D2A30}
+.swatch .sample{font-family:Georgia,serif;font-size:1.05rem;line-height:1.5;margin-top:8px}
+footer{max-width:1040px;margin:0 auto;padding:28px 22px 54px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:.88rem;color:var(--muted)}
+footer a{color:var(--gold);text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./">
+    <img src="assets/icon-512.png" alt="Velum">
+    <span>Velum</span>
+  </a>
+  <div class="lang-pills">
+    <button class="lang-btn active" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('es')">ES</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-card">
+    <div>
+      <div class="eyebrow" id="t-eyebrow">BÍBLIA SAGRADA · 100% OFFLINE · ZERO ANÚNCIOS</div>
+      <h1 id="t-h1">Um santuário sereno para ler, estudar e contemplar as Escrituras.</h1>
+      <p id="t-sub">Todos os 66 livros em Português, Inglês e Espanhol sem precisar de internet, com tipografia clássica de livro impresso, estudo contextual e cartões PNG para compartilhar.</p>
+      <div class="cta-row">
+        <a class="btn-gold" href="https://play.google.com/store/apps/details?id=app.velum.bible" id="t-cta">Baixar no Google Play</a>
+        <a class="btn-ghost" href="../privacidade/velum.html" id="t-priv-link">Privacidade &amp; Termos</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="assets/feature-graphic-1024x500.png" alt="Velum — Bíblia Sagrada · Holy Bible · Santa Biblia">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="sec-head">
+    <div class="eyebrow" style="color:var(--gold)" id="t-f-eye">FEITO PARA LEITURA PROFUNDA</div>
+    <h2 id="t-f-title">Simplicidade editorial, profundidade real</h2>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3 id="f1-t">3 Bíblias 100% Offline</h3>
+      <p id="f1-p">93.272 versículos embutidos no aparelho: Bíblia Livre (PT · CC BY 4.0), Berean Standard Bible (EN) e Reina-Valera 1909 (ES). Busca instantânea sem internet.</p>
+    </div>
+    <div class="card">
+      <h3 id="f2-t">Estúdio de Cartão PNG</h3>
+      <p id="f2-p">Transforme qualquer versículo em arte editorial pronta para WhatsApp Status e Instagram Stories (9:16) ou Feed (1:1) em segundos.</p>
+    </div>
+    <div class="card">
+      <h3 id="f3-t">Estudo Contextual &amp; Originais</h3>
+      <p id="f3-p">Toque em qualquer versículo para explorar contexto histórico, palavras-chave em hebraico e grego, referências cruzadas e reflexões contemplativas.</p>
+    </div>
+  </div>
+
+  <div class="themes">
+    <div class="swatch sw-light">
+      <div class="eyebrow" style="color:#9C6E2E">PERGAMINHO</div>
+      <div class="sample">“O Senhor é meu pastor, nada me faltará.”</div>
+    </div>
+    <div class="swatch sw-sepia">
+      <div class="eyebrow" style="color:#8C5820">SÉPIA</div>
+      <div class="sample">“Ele me faz deitar em pastos verdes e águas quietas.”</div>
+    </div>
+    <div class="swatch sw-dark">
+      <div class="eyebrow" style="color:#D6B06C">NOTURNO · OBSIDIANA</div>
+      <div class="sample">“A tua palavra é lâmpada para os meus pés.”</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 ClickPay Tecnologia Ltda. (RivooStudios) · <code>app.velum.bible</code></div>
+  <div>
+    <a href="../privacidade/velum.html">Privacidade (PT)</a> ·
+    <a href="../privacy/velum.html">Privacy (EN)</a> ·
+    <a href="../termos/velum.html">Termos (PT)</a> ·
+    <a href="../terms/velum.html">Terms (EN)</a> ·
+    <a href="mailto:contato@clickpay.app.br">contato@clickpay.app.br</a>
+  </div>
+</footer>
+
+<script>
+const copy = {
+  pt: {
+    eyebrow: "BÍBLIA SAGRADA · 100% OFFLINE · ZERO ANÚNCIOS",
+    h1: "Um santuário sereno para ler, estudar e contemplar as Escrituras.",
+    sub: "Todos os 66 livros em Português, Inglês e Espanhol sem precisar de internet, com tipografia clássica de livro impresso, estudo contextual e cartões PNG para compartilhar.",
+    cta: "Baixar no Google Play",
+    priv: "Privacidade & Termos",
+    privHref: "../privacidade/velum.html",
+    fEye: "FEITO PARA LEITURA PROFUNDA",
+    fTitle: "Simplicidade editorial, profundidade real",
+    f1t: "3 Bíblias 100% Offline",
+    f1p: "93.272 versículos embutidos no aparelho: Bíblia Livre (PT · CC BY 4.0), Berean Standard Bible (EN) e Reina-Valera 1909 (ES). Busca instantânea sem internet.",
+    f2t: "Estúdio de Cartão PNG",
+    f2p: "Transforme qualquer versículo em arte editorial pronta para WhatsApp Status e Instagram Stories (9:16) ou Feed (1:1) em segundos.",
+    f3t: "Estudo Contextual & Originais",
+    f3p: "Toque em qualquer versículo para explorar contexto histórico, palavras-chave em hebraico e grego, referências cruzadas e reflexões contemplativas."
+  },
+  en: {
+    eyebrow: "HOLY BIBLE · 100% OFFLINE · ZERO ADS",
+    h1: "A quiet sanctuary to read, study, and contemplate Scripture.",
+    sub: "All 66 books in English, Portuguese, and Spanish completely offline—crafted with fine-press typography, contextual original-language insights, and PNG verse cards.",
+    cta: "Get it on Google Play",
+    priv: "Privacy & Terms",
+    privHref: "../privacy/velum.html",
+    fEye: "BUILT FOR UNHURRIED READING",
+    fTitle: "Fine-press beauty, deep Scripture study",
+    f1t: "3 Full Bibles 100% Offline",
+    f1p: "93,272 verses bundled locally: Berean Standard Bible (EN), Bíblia Livre (PT · CC BY 4.0), and Reina-Valera 1909 (ES) with instant offline search.",
+    f2t: "High-Res PNG Verse Studio",
+    f2p: "Turn any verse into gallery-grade artwork formatted for Instagram Stories (9:16) or Square Feed (1:1) in seconds.",
+    f3t: "Contextual & Original-Language Study",
+    f3p: "Tap any verse for historical background, Hebrew & Greek key terms, cross references, and calm daily reflection."
+  },
+  es: {
+    eyebrow: "SANTA BIBLIA · 100% OFFLINE · CERO ANUNCIOS",
+    h1: "Un santuario sereno para leer, estudiar y meditar las Escrituras.",
+    sub: "Los 66 libros en Español, Portugués e Inglés sin conexión a internet, con tipografía clásica editorial, estudio contextual y tarjetas PNG listas para compartir.",
+    cta: "Descargar en Google Play",
+    priv: "Privacidad y Términos",
+    privHref: "../privacidade/velum.html",
+    fEye: "HECHO PARA LECTURA PROFUNDA",
+    fTitle: "Belleza editorial, estudio profundo",
+    f1t: "3 Biblias 100% Sin Conexión",
+    f1p: "93.272 versículos incluidos en el dispositivo: Reina-Valera 1909 (ES), Bíblia Livre (PT) y Berean Standard Bible (EN) con búsqueda instantánea.",
+    f2t: "Estudio de Tarjetas PNG",
+    f2p: "Convierte cualquier versículo en una imagen artística para WhatsApp e Instagram Stories (9:16) o Feed (1:1) en segundos.",
+    f3t: "Estudio Contextual y Originales",
+    f3p: "Toca cualquier versículo para ver el contexto histórico, palabras clave en hebreo y griego, referencias cruzadas y reflexión diaria."
+  }
+};
+function setLang(l) {
+  const c = copy[l];
+  document.getElementById('t-eyebrow').textContent = c.eyebrow;
+  document.getElementById('t-h1').textContent = c.h1;
+  document.getElementById('t-sub').textContent = c.sub;
+  document.getElementById('t-cta').textContent = c.cta;
+  const pl = document.getElementById('t-priv-link');
+  pl.textContent = c.priv; pl.href = c.privHref;
+  document.getElementById('t-f-eye').textContent = c.fEye;
+  document.getElementById('t-f-title').textContent = c.fTitle;
+  document.getElementById('f1-t').textContent = c.f1t;
+  document.getElementById('f1-p').textContent = c.f1p;
+  document.getElementById('f2-t').textContent = c.f2t;
+  document.getElementById('f2-p').textContent = c.f2p;
+  document.getElementById('f3-t').textContent = c.f3t;
+  document.getElementById('f3-p').textContent = c.f3p;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent.toLowerCase() === l));
+}
+</script>
+</body>
+</html>
