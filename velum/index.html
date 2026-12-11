@@ -47,6 +47,12 @@ header{max-width:1040px;margin:0 auto;padding:20px 22px;display:flex;align-items
 .sw-sepia{background:#F2E7D3;color:#2C2117;border-color:#D8C5A3}
 .sw-dark{background:#0E0E11;color:#ECE6DA;border-color:#2D2A30}
 .swatch .sample{font-family:Georgia,serif;font-size:1.05rem;line-height:1.5;margin-top:8px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.gallery{grid-template-columns:1fr}}
+.gallery-item{border-radius:20px;overflow:hidden;border:1px solid var(--border);background:var(--obs);box-shadow:0 18px 40px rgba(30,22,10,.14);transition:transform .25s ease,box-shadow .25s ease}
+.gallery-item:hover{transform:translateY(-4px);box-shadow:0 24px 52px rgba(30,22,10,.22)}
+.gallery-item img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
 footer{max-width:1040px;margin:0 auto;padding:28px 22px 54px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:.88rem;color:var(--muted)}
 footer a{color:var(--gold);text-decoration:none;font-weight:600}
 </style>
@@ -117,6 +123,19 @@ footer a{color:var(--gold);text-decoration:none;font-weight:600}
   </div>
 </section>
 
+<section class="section">
+  <div class="sec-head">
+    <div class="eyebrow" style="color:var(--gold)" id="t-g-eye">GALERIA DO APLICATIVO</div>
+    <h2 id="t-g-title">Cada página pensada como um livro de alta edição</h2>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item"><img src="assets/01_hero_sanctuary.png" alt="Velum — Santuário de Leitura" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/02_editorial_typography.png" alt="Velum — Tipografia Editorial" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/03_obsidian_night_mode.png" alt="Velum — Modo Noturno Obsidiana" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/05_three_editorial_themes.png" alt="Velum — 3 Temas Editoriais" loading="lazy"></div>
+  </div>
+</section>
+
 <footer>
   <div>© 2026 ClickPay Tecnologia Ltda. (RivooStudios) · <code>app.velum.bible</code></div>
   <div>
@@ -144,7 +163,9 @@ const copy = {
     f2t: "Estúdio de Cartão PNG",
     f2p: "Transforme qualquer versículo em arte editorial pronta para WhatsApp Status e Instagram Stories (9:16) ou Feed (1:1) em segundos.",
     f3t: "Estudo Contextual & Originais",
-    f3p: "Toque em qualquer versículo para explorar contexto histórico, palavras-chave em hebraico e grego, referências cruzadas e reflexões contemplativas."
+    f3p: "Toque em qualquer versículo para explorar contexto histórico, palavras-chave em hebraico e grego, referências cruzadas e reflexões contemplativas.",
+    gEye: "GALERIA DO APLICATIVO",
+    gTitle: "Cada página pensada como um livro de alta edição"
   },
   en: {
     eyebrow: "HOLY BIBLE · 100% OFFLINE · ZERO ADS",
@@ -160,7 +181,9 @@ const copy = {
     f2t: "High-Res PNG Verse Studio",
     f2p: "Turn any verse into gallery-grade artwork formatted for Instagram Stories (9:16) or Square Feed (1:1) in seconds.",
     f3t: "Contextual & Original-Language Study",
-    f3p: "Tap any verse for historical background, Hebrew & Greek key terms, cross references, and calm daily reflection."
+    f3p: "Tap any verse for historical background, Hebrew & Greek key terms, cross references, and calm daily reflection.",
+    gEye: "APP SHOWCASE",
+    gTitle: "Every page crafted like a fine-press volume"
   },
   es: {
     eyebrow: "SANTA BIBLIA · 100% OFFLINE · CERO ANUNCIOS",
@@ -176,7 +199,9 @@ const copy = {
     f2t: "Estudio de Tarjetas PNG",
     f2p: "Convierte cualquier versículo en una imagen artística para WhatsApp e Instagram Stories (9:16) o Feed (1:1) en segundos.",
     f3t: "Estudio Contextual y Originales",
-    f3p: "Toca cualquier versículo para ver el contexto histórico, palabras clave en hebreo y griego, referencias cruzadas y reflexión diaria."
+    f3p: "Toca cualquier versículo para ver el contexto histórico, palabras clave en hebreo y griego, referencias cruzadas y reflexión diaria.",
+    gEye: "GALERÍA DE LA APP",
+    gTitle: "Cada página diseñada como un libro de edición fina"
   }
 };
 function setLang(l) {
@@ -195,6 +220,8 @@ function setLang(l) {
   document.getElementById('f2-p').textContent = c.f2p;
   document.getElementById('f3-t').textContent = c.f3t;
   document.getElementById('f3-p').textContent = c.f3p;
+  document.getElementById('t-g-eye').textContent = c.gEye;
+  document.getElementById('t-g-title').textContent = c.gTitle;
   document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent.toLowerCase() === l));
 }
 </script>
