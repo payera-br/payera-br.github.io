@@ -23,7 +23,7 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <body>
 <nav><a href="../privacy/comandum.html">English</a> | <a href="../termos/comandum.html">Termos de Uso</a></nav>
 <h1>Política de Privacidade do Comandum</h1>
-<p><strong>Vigente a partir de:</strong> 17 de dezembro de 2026. <strong>Versão:</strong> 1.0.</p>
+<p><strong>Vigente a partir de:</strong> 19 de dezembro de 2026. <strong>Versão:</strong> 1.1.</p>
 <p>Esta política explica quais dados o aplicativo <strong>Comandum</strong> trata, para quê, com quem e como você exerce seus direitos. Ela vale para o aplicativo distribuído no Google Play para Android.</p>
 
 <h2>1. Quem é o responsável</h2>
@@ -33,15 +33,16 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <div class="box"><ul>
 <li>O Comandum não tem anúncios, não pede conta e não usa identificador de publicidade.</li>
 <li>Os comandos e o que você digita vão do celular direto para a TV, pela sua rede. Eles não passam por servidores nossos.</li>
-<li>A internet só é usada pelo Comandum Plus, que é opcional: o Google Play cobra e a RevenueCat confirma a compra.</li>
+<li>Pela internet vão só duas coisas: a compra do Comandum Plus, que é opcional (o Google Play cobra e a RevenueCat confirma), e três avisos de uso sem conteúdo, para o Google Analytics para Firebase.</li>
 <li>Não vendemos dados pessoais.</li>
 </ul></div>
 
 <h2>3. O que fica só no seu celular</h2>
-<p>O nome e o endereço de rede das TVs pareadas, a chave que permite reconectar sem código, as suas preferências (material, vibração, botões de volume, tela de bloqueio) e a informação de que o Plus está ativo. Esses dados não entram na cópia de segurança do Android e somem quando você desinstala o app ou apaga os dados dele. A exceção é o identificador da compra, explicado no item 5. A opção "Esquecer esta TV" apaga os dados daquela TV.</p>
+<p>O nome, o endereço de rede e a identificação das TVs pareadas (numa TV Roku, o número de série dela), as suas preferências (material, vibração, botões de volume, tela de bloqueio) e a informação de que o Plus está ativo. Esses dados não entram na cópia de segurança do Android e somem quando você desinstala o app ou apaga os dados dele. A exceção é o identificador da compra, explicado no item 5. A opção "Esquecer esta TV" apaga os dados daquela TV.</p>
 
 <h2>4. O que é enviado à sua TV</h2>
-<p>No pareamento, o modelo do celular, para a TV mostrar quem está conectando. Depois, os comandos que você toca e os textos que você manda digitar. O app não guarda esses textos. O que a TV faz com eles segue a política do fabricante da TV e do aplicativo aberto nela.</p>
+<p>No pareamento, o app pede à TV o nome e o número de série dela. Depois, manda os comandos que você toca e os textos que você manda digitar. O app não guarda esses textos. O que a TV faz com eles segue a política do fabricante da TV e do aplicativo aberto nela.</p>
+<p>Com TVs e aparelhos Roku, essa conversa usa o protocolo da própria Roku, que não tem criptografia. Ela fica dentro da sua rede Wi-Fi, mas alguém conectado à mesma rede poderia, em tese, ver os comandos e os textos.</p>
 
 <h2>5. O que é enviado pela internet</h2>
 <p>Se você abre a tela do Comandum Plus, tenta comprar ou já tem o Plus:</p>
@@ -49,7 +50,9 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <li>o <strong>Google Play</strong> informa o preço e processa o pagamento. Não recebemos o número do seu cartão. Os componentes de cobrança do Google podem enviar a ele dados técnicos sobre o funcionamento da compra;</li>
 <li>a <strong>RevenueCat</strong>, nossa operadora, recebe um identificador anônimo, o recibo da compra e dados técnicos (versão do app e do Android, modelo do aparelho, país e moeda da loja). Ela também recebe o endereço IP da conexão. Depois de uma compra, o identificador anônimo pode ser guardado na cópia de segurança da sua conta Google (serviço Block Store), para recuperar o Plus em outro celular.</li>
 </ul>
-<p>Quem nunca abre a tela do Plus não gera nenhum desses envios. Políticas: <a href="https://policies.google.com/privacy">Google</a> e <a href="https://www.revenuecat.com/privacy">RevenueCat</a>. Essas empresas podem tratar dados fora do Brasil.</p>
+<p>Quem nunca abre a tela do Plus não gera nenhum desses envios.</p>
+<p>O <strong>Google Analytics para Firebase</strong>, do Google, como nosso operador, recebe três avisos, cada um só com o nome: o app foi aberto no dia seguinte ao primeiro uso; o primeiro comando chegou a uma TV; a tela do Plus apareceu. Junto vão um identificador do app instalado, criado pelo Firebase, dados técnicos (modelo do aparelho, versões do Android e do app, idioma, país e região aproximados pela conexão) e o endereço IP. Nunca vão o nome ou o endereço da TV, as teclas nem os textos. O app não usa o identificador de publicidade, e esses dados nunca servem para personalizar anúncios. Usamos os avisos para saber se quem instala usa o app e para medir as nossas campanhas no Google Ads. Na União Europeia, na Islândia, em Liechtenstein, na Noruega, no Reino Unido e na Suíça, esses avisos ficam desligados.</p>
+<p>Políticas: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a> e <a href="https://www.revenuecat.com/privacy">RevenueCat</a>. Essas empresas podem tratar dados fora do Brasil.</p>
 
 <h2>6. Permissões do Android</h2>
 <div class="t"><table>
@@ -65,13 +68,15 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <tr><th>Dado</th><th>Finalidade</th><th>Base legal</th></tr>
 <tr><td>Identificador anônimo e recibo da compra</td><td>Liberar e restaurar o Plus, evitar fraude</td><td>Execução de contrato (LGPD, art. 7º, V; GDPR, art. 6(1)(b))</td></tr>
 <tr><td>Registros fiscais dos pedidos</td><td>Obrigações fiscais e contábeis</td><td>Obrigação legal (LGPD, art. 7º, II; GDPR, art. 6(1)(c))</td></tr>
+<tr><td>Avisos de uso, identificador do app instalado e dados técnicos (Firebase)</td><td>Saber se o app é usado e medir campanhas</td><td>Legítimo interesse (LGPD, art. 7º, IX)</td></tr>
 <tr><td>E-mails ao suporte</td><td>Responder você</td><td>Execução de contrato ou legítimo interesse</td></tr>
 </table></div>
 
 <h2 id="exclusao">8. Como excluir seus dados</h2>
 <div class="box"><ul>
 <li><strong>No celular:</strong> desinstale o Comandum ou apague os dados dele nas configurações do Android. Se você comprou o Plus, o identificador anônimo pode continuar na cópia de segurança da sua conta Google, que você gerencia nas configurações do Google.</li>
-<li><strong>Na TV:</strong> remova o celular na lista de controles ou dispositivos pareados da própria TV, se ela tiver essa opção.</li>
+<li><strong>Na TV:</strong> remova o celular na lista de controles ou dispositivos pareados da própria TV, se ela tiver essa opção. Numa TV Roku, desligue o controle por aplicativos móveis em Configurações, Sistema, Configurações avançadas do sistema, para recusar qualquer celular.</li>
+<li><strong>No Firebase:</strong> ao desinstalar o app ou apagar os dados dele, o identificador do app instalado deixa de existir. Os avisos já enviados ficam guardados pelo Google por até 14 meses. Para apagá-los antes, escreva para nós como explicado abaixo.</li>
 <li><strong>Na RevenueCat:</strong> escreva para <strong>contato@clickpay.app.br</strong> com o assunto "Exclusão de dados, Comandum" e o número do pedido do Google Play. Respondemos em até 15 dias úteis. Registros exigidos por lei fiscal são mantidos pelo prazo legal.</li>
 </ul></div>
 
