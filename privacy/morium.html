@@ -31,7 +31,7 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 </nav>
 
 <h1>Privacy Policy — Morium</h1>
-<p><strong>Effective date:</strong> December 12, 2026 · <strong>Version:</strong> 1.0 · <strong>Android Package:</strong> <code>app.morium.stoic</code></p>
+<p><strong>Effective date:</strong> December 19, 2026 · <strong>Version:</strong> 1.1 · <strong>Android Package:</strong> <code>app.morium.stoic</code></p>
 
 <p>This policy explains what data <strong>Morium — Stoic Journal</strong> (the "App") processes, why it is processed, with whom it is shared, and how you can delete your data. It applies to the Android app distributed on Google Play.</p>
 
@@ -42,9 +42,10 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <div class="box">
 <ul>
   <li><strong>100% private offline journal:</strong> all morning/evening reflections, Dichotomy of Control entries, breathwork session counts, and your Memento Mori birth year stay <strong>strictly on your device</strong>. We never read, upload, or sell your journal content.</li>
-  <li><strong>Zero ads &amp; zero ad tracking:</strong> Morium contains no ads and does not collect the Advertising ID.</li>
+  <li><strong>Zero ads &amp; no Advertising ID:</strong> Morium contains no ads and does not collect the Advertising ID.</li>
   <li><strong>No account required:</strong> use the App without sharing your name, email, or phone number.</li>
   <li><strong>Optional subscriptions (Morium Plus):</strong> processed solely by <strong>Google Play Billing</strong> with receipt validation via <strong>RevenueCat</strong>.</li>
+  <li><strong>Usage measurement without content:</strong> outside the European Economic Area, the United Kingdom and Switzerland, Morium sends <strong>Google Analytics for Firebase</strong> a random app-instance identifier, usage events with no content and technical device data, with no Advertising ID (section 3.4).</li>
 </ul>
 </div>
 
@@ -58,17 +59,37 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h3>3.3 General Wellness Notice</h3>
 <p>Morium is a philosophical journaling and breathwork tool for general mindfulness and wellness. It does not provide medical or clinical diagnosis, advice, or treatment.</p>
 
+<h3>3.4 Usage Measurement — Google Analytics for Firebase</h3>
+<p>Morium includes the <strong>Google Analytics for Firebase</strong> SDK (Firebase Analytics), provided by Google, to measure in aggregate whether people who install the App actually use it.</p>
+<p><strong>Where measurement stays off:</strong> the App has no consent screen. For that reason measurement is not turned on when the device's country — read from the SIM card; if there is none, from the mobile network; if there is none, from the region set in the system — is in the European Economic Area, the United Kingdom or Switzerland, or when the country cannot be determined. In those cases nothing is sent to Google Analytics.</p>
+<p>In all other cases, the following is sent to Google:</p>
+<ul>
+  <li>a <strong>random app-instance identifier</strong> created by the SDK, which contains no name, email or phone number;</li>
+  <li><strong>automatic SDK events</strong>, such as first open, sessions, screen views and app updates; if you make a purchase or subscribe, the SDK may also record the purchase event with the product identifier and price;</li>
+  <li><strong>three custom events with no parameters:</strong> <code>day1_return</code> (you opened the app on the day after you first opened it), <code>first_core_action</code> (the first time you saved a new journal entry) and <code>paywall_view</code> (the Morium Plus offer screen was shown);</li>
+  <li><strong>technical data:</strong> device model, Android version, app version, language, and country/approximate region, which Google derives from the IP address. We do not receive the IP address.</li>
+</ul>
+<p><strong>What is never sent:</strong> content. No journal text, mood, virtue, saved passage, birth year or breathing data is sent.</p>
+<p><strong>Advertising ID:</strong> not collected. The <code>AD_ID</code> permission is removed from the App and the SDK's Advertising ID collection is disabled. Use of this data for ad personalisation is always denied.</p>
+<p><strong>Purposes:</strong> (a) to understand, in aggregate, whether people who install the App use it; (b) to measure the result of our own install campaigns on Google Ads, through aggregate conversion counts. Morium still shows no ads, and we do not sell this data.</p>
+<p><strong>Legal basis:</strong> legitimate interest (LGPD art. 7, IX), with the right to object. This data is not collected in the European Economic Area, the United Kingdom or Switzerland, as described above.</p>
+<p><strong>Sharing and international transfer:</strong> this data is processed by <strong>Google LLC</strong>, which may process it outside your country (including in the United States) under recognized safeguards such as Standard Contractual Clauses.</p>
+<p><strong>Retention:</strong> Google Analytics keeps event-level and user-level data for up to 2 months; aggregated reports are kept longer.</p>
+<p><strong>How to object:</strong> the App has no switch to turn measurement off. You can object to this processing by emailing <strong>contato@clickpay.app.br</strong>. Uninstalling the App or clearing its data in Android Settings deletes the identifier stored on the device.</p>
+<p>See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://support.google.com/analytics/answer/11582702" rel="noopener">the data collected by the Google Analytics for Firebase SDK</a>.</p>
+
 <h2>4. Data Retention &amp; Deletion</h2>
 <div id="deletion" class="box">
   <h3>How to Delete Your Morium Data</h3>
   <ul>
     <li><strong>Local data (journal, Memento Mori, preferences):</strong> clear App storage in Android Settings or uninstall <strong>Morium</strong> for immediate permanent removal.</li>
     <li><strong>Subscription technical records (RevenueCat anonymous ID):</strong> email <strong>contato@clickpay.app.br</strong> with subject <em>"Data Deletion — Morium"</em> (and your Google Play GPA order number if applicable). Requests are fulfilled within 15 business days, subject to mandatory tax/accounting retention laws.</li>
+    <li><strong>Usage measurement data (Google Analytics for Firebase):</strong> clearing app storage or uninstalling deletes the identifier stored on the device. To object to measurement or request deletion, email <strong>contato@clickpay.app.br</strong>. Google keeps event-level and user-level data for up to 2 months; aggregated reports are kept longer (section 3.4).</li>
   </ul>
 </div>
 
 <h2>5. Children &amp; Contact</h2>
-<p>Morium is intended for audiences aged 13 and older. For any privacy inquiry under GDPR, CCPA, or LGPD, contact <strong>contato@clickpay.app.br</strong>.</p>
+<p>Morium is intended for audiences aged 13 and older. For any privacy inquiry under GDPR, CCPA, or LGPD, including an objection to the usage measurement described in section 3.4, contact <strong>contato@clickpay.app.br</strong>.</p>
 
 <footer>© 2026 ClickPay Tecnologia Ltda. (RivooStudios) · Morium (<code>app.morium.stoic</code>)</footer>
 </body>
