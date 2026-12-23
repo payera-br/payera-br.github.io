@@ -26,32 +26,53 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 </nav>
 
 <h1>Privacy Policy — Sondum</h1>
-<p><strong>Effective date:</strong> December 14, 2026 · <strong>Version:</strong> 1.0 · <strong>Android Package:</strong> <code>app.sondum.meter</code></p>
+<p><strong>Effective date:</strong> December 19, 2026 · <strong>Version:</strong> 1.1 · <strong>Android Package:</strong> <code>app.sondum.meter</code></p>
 
 <p>This policy explains how <strong>Sondum</strong>, developed by <strong>ClickPay Tecnologia Ltda.</strong> (RivooStudios, CNPJ 61.494.044/0001-00, São Paulo/SP, Brazil), handles data on Android.</p>
 
 <h2>1. Plain-language summary</h2>
 <div class="box">
 <ul>
-  <li><strong>100% local telemetry:</strong> battery measurements (watts, current, temperature, cycles), cable benchmarks, room Wi-Fi maps, neighbor channels, and local LAN scans run <strong>strictly on your device</strong>. None of your hardware or local network data is uploaded to our servers.</li>
+  <li><strong>On-device measurements:</strong> battery measurements (watts, current, temperature, cycles), cable benchmarks, room Wi-Fi maps, neighbor channels, and local LAN scans run <strong>strictly on your device</strong>. None of these measurements and none of your local network data is uploaded to our servers or sent to Google Analytics.</li>
   <li><strong>Optional Location permission:</strong> requested solely because Android requires it to read your connected Wi-Fi SSID and neighbor channel scan results. GPS coordinates are never collected, stored, or transmitted.</li>
   <li><strong>Zero ads &amp; zero Advertising ID:</strong> Sondum contains no ad SDKs and does not declare the <code>AD_ID</code> permission.</li>
   <li><strong>No account required:</strong> no sign-up, name, or email is needed.</li>
   <li><strong>Optional Sondum Plus purchases:</strong> processed via <strong>Google Play Billing</strong> and validated through <strong>RevenueCat</strong> using an anonymous installation ID and purchase receipt only.</li>
+  <li><strong>Usage measurement without content:</strong> outside the European Economic Area, the United Kingdom and Switzerland, Sondum sends <strong>Google Analytics for Firebase</strong> a random app-instance identifier, usage events with no content and technical device data, with no Advertising ID (section 2).</li>
 </ul>
 </div>
 
-<h2>2. Data Deletion</h2>
+<h2>2. Usage measurement — Google Analytics for Firebase</h2>
+<p>Sondum includes the <strong>Google Analytics for Firebase</strong> SDK (Firebase Analytics), provided by Google, to measure in aggregate whether people who install the app actually use it.</p>
+<p><strong>Where measurement stays off:</strong> the app has no consent screen. For that reason measurement is not turned on when the device's country — read from the SIM card; if there is none, from the mobile network; if there is none, from the region set in the system — is in the European Economic Area, the United Kingdom or Switzerland, or when the country cannot be determined. In those cases nothing is sent to Google Analytics.</p>
+<p>In all other cases, the following is sent to Google:</p>
+<ul>
+  <li>a <strong>random app-instance identifier</strong> created by the SDK, which contains no name, email or phone number;</li>
+  <li><strong>automatic SDK events</strong>, such as first open, sessions, screen views and app updates; if you make a purchase or subscribe, the SDK may also record the purchase event with the product identifier and price;</li>
+  <li><strong>three custom events with no parameters:</strong> <code>day1_return</code> (you opened the app on the day after you first opened it), <code>first_core_action</code> (the first time an internet speed test finished with a result) and <code>paywall_view</code> (the Sondum Plus offer screen was shown);</li>
+  <li><strong>technical data:</strong> device model, Android version, app version, language, and country/approximate region, which Google derives from the IP address. We do not receive the IP address.</li>
+</ul>
+<p><strong>What is never sent:</strong> content. No measurement result (speed, latency, battery, signal), Wi-Fi network name (SSID), list of devices on your network or location is sent.</p>
+<p><strong>Advertising ID:</strong> not collected. The <code>AD_ID</code> permission is removed from the app and the SDK's Advertising ID collection is disabled. Use of this data for ad personalisation is always denied.</p>
+<p><strong>Purposes:</strong> (a) to understand, in aggregate, whether people who install the app use it; (b) to measure the result of our own install campaigns on Google Ads, through aggregate conversion counts. Sondum still shows no ads, and we do not sell this data.</p>
+<p><strong>Legal basis:</strong> legitimate interest (LGPD art. 7, IX), with the right to object. This data is not collected in the European Economic Area, the United Kingdom or Switzerland, as described above.</p>
+<p><strong>Sharing and international transfer:</strong> this data is processed by <strong>Google LLC</strong>, which may process it outside your country (including in the United States) under recognized safeguards such as Standard Contractual Clauses.</p>
+<p><strong>Retention:</strong> Google Analytics keeps event-level and user-level data for up to 2 months; aggregated reports are kept longer.</p>
+<p><strong>How to object:</strong> the app has no switch to turn measurement off. You can object to this processing by emailing <strong>contato@clickpay.app.br</strong>. Uninstalling the app or clearing its data in Android Settings deletes the identifier stored on the device.</p>
+<p>See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://support.google.com/analytics/answer/11582702" rel="noopener">the data collected by the Google Analytics for Firebase SDK</a>.</p>
+
+<h2>3. Data Deletion</h2>
 <div id="deletion" class="box">
   <h3>How to delete your Sondum data</h3>
   <ul>
     <li><strong>Local data:</strong> clear app storage in Android Settings or uninstall Sondum for immediate, permanent deletion.</li>
     <li><strong>Subscription technical ID (RevenueCat):</strong> email <strong>contato@clickpay.app.br</strong> with subject <em>"Data Deletion — Sondum"</em> (include your Google Play GPA order number if available). Requests are fulfilled within 15 business days.</li>
+    <li><strong>Usage measurement data (Google Analytics for Firebase):</strong> clearing app storage or uninstalling deletes the identifier stored on the device. To object to measurement or request deletion, email <strong>contato@clickpay.app.br</strong>. Google keeps event-level and user-level data for up to 2 months; aggregated reports are kept longer (section 2).</li>
   </ul>
 </div>
 
-<h2>3. Contact</h2>
-<p>Privacy &amp; DPO contact: <strong>contato@clickpay.app.br</strong>. Sondum is not directed to children under 13.</p>
+<h2>4. Contact</h2>
+<p>Privacy &amp; DPO contact, including objections to the usage measurement described in section 2: <strong>contato@clickpay.app.br</strong>. Sondum is not directed to children under 13.</p>
 
 <footer>© 2026 ClickPay Tecnologia Ltda. (RivooStudios) · Sondum (<code>app.sondum.meter</code>)</footer>
 </body>
