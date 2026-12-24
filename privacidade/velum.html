@@ -31,7 +31,7 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 </nav>
 
 <h1>Política de Privacidade — Velum</h1>
-<p><strong>Vigente a partir de:</strong> 11 de dezembro de 2026 · <strong>Versão:</strong> 1.0 · <strong>Pacote Android:</strong> <code>app.velum.bible</code></p>
+<p><strong>Vigente a partir de:</strong> 24 de dezembro de 2026 · <strong>Versão:</strong> 1.2 · <strong>Pacote Android:</strong> <code>app.velum.bible</code></p>
 
 <p>Esta política explica de forma clara quais dados o aplicativo <strong>Velum: Bíblia Sagrada Offline</strong> (o "Aplicativo") trata, para qual finalidade, com quem compartilha e como você exerce seus direitos. Ela se aplica ao Aplicativo distribuído na Google Play Store para Android.</p>
 
@@ -42,10 +42,11 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h2>2. Resumo em linguagem simples</h2>
 <div class="box">
 <ul>
-  <li><strong>Zero anúncios:</strong> o Velum não exibe banners, vídeos publicitários nem utiliza redes de anúncios (como AdMob) para rastrear sua leitura.</li>
+  <li><strong>Zero anúncios:</strong> o Velum não exibe banners nem vídeos publicitários e não contém SDK de rede de anúncios (como AdMob).</li>
   <li><strong>Sem conta obrigatória:</strong> você lê todos os 66 livros da Bíblia em Português, Inglês e Espanhol <strong>100% offline</strong>, sem informar nome, e-mail ou telefone.</li>
-  <li><strong>Seus dados de leitura ficam só no seu aparelho:</strong> destaques, favoritos, anotações pessoais, capítulo atual, idioma e preferências visuais são armazenados localmente.</li>
-  <li><strong>Assinaturas opcionais (Velum Plus):</strong> compras e assinaturas são processadas exclusivamente pelo <strong>Google Play Billing</strong> (PIX, cartão ou saldo Google Play) com validação técnica de recibo via <strong>RevenueCat</strong>. Nunca temos acesso aos dados do seu cartão ou chave PIX.</li>
+  <li><strong>Seus dados de leitura ficam só no seu aparelho:</strong> destaques, favoritos, anotações pessoais, capítulo atual, foco espiritual e preferências visuais são armazenados localmente. A única preferência enviada para fora é o idioma do app (seções 3.2 e 3.5).</li>
+  <li><strong>Assinaturas opcionais (Velum Plus):</strong> compras e assinaturas são processadas exclusivamente pelo <strong>Google Play Billing</strong> (PIX, cartão ou saldo Google Play) com validação técnica de recibo via <strong>RevenueCat</strong>. Nunca temos acesso aos dados do seu cartão ou chave PIX. Quando a tela de planos abre, o RevenueCat também é avisado, em todos os países (seção 3.2).</li>
+  <li><strong>Medição de uso sem conteúdo:</strong> fora do Espaço Econômico Europeu, do Reino Unido e da Suíça, o Velum envia ao <strong>Google Analytics para Firebase</strong> um identificador aleatório da instalação, eventos de uso que não dizem o que você lê e dados técnicos do aparelho, sem ID de publicidade (seção 3.5).</li>
   <li><strong>Não vendemos dados pessoais</strong> sob nenhuma circunstância.</li>
 </ul>
 </div>
@@ -53,14 +54,15 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h2>3. Quais dados tratamos</h2>
 
 <h3>3.1 Dados armazenados exclusivamente no seu aparelho</h3>
-<p>Destaques coloridos, favoritos, anotações pessoais de estudo, último capítulo lido, preferências de tipografia/tema, foco do onboarding e idioma selecionado ficam salvos localmente no dispositivo (<code>SharedPreferences</code> e banco SQLite local). Nós <strong>não coletamos nem enviamos</strong> o conteúdo das suas anotações para servidores próprios. Caso o backup automático do Android esteja ativo na sua conta Google, o próprio sistema operacional poderá incluir esses arquivos no seu backup pessoal gerenciado pelo Google.</p>
+<p>Destaques coloridos, favoritos, anotações pessoais de estudo, último capítulo lido, preferências de tipografia/tema, foco do onboarding e idioma selecionado ficam salvos localmente no dispositivo (<code>SharedPreferences</code> e banco SQLite local). Nós <strong>não coletamos nem enviamos</strong> esses dados para servidores próprios, nem os enviamos ao RevenueCat ou ao Google Analytics; a única exceção é o idioma do app, como descrito nas seções 3.2 e 3.5. Caso o backup automático do Android esteja ativo na sua conta Google, o próprio sistema operacional poderá incluir esses arquivos no seu backup pessoal gerenciado pelo Google.</p>
 
 <h3>3.2 Compras e assinaturas — Google Play Billing e RevenueCat</h3>
-<p>Caso você opte por assinar o <strong>Velum Plus</strong> (<code>velum_plus_annual</code>, <code>velum_plus_monthly</code> ou <code>velum_plus_lifetime</code>), o pagamento é processado diretamente pela Google Play. Para validar recibos, evitar fraudes e permitir a restauração de compras em reinstalações, utilizamos o SDK do <strong>RevenueCat</strong>, que trata estritamente:</p>
+<p>Caso você opte por assinar o <strong>Velum Plus</strong> (<code>velum_plus_annual</code>, <code>velum_plus_monthly</code> ou <code>velum_plus_lifetime</code>), o pagamento é processado diretamente pela Google Play. Para validar recibos, evitar fraudes e permitir a restauração de compras em reinstalações, utilizamos o SDK do <strong>RevenueCat</strong>, que trata:</p>
 <ul>
   <li><strong>identificador anônimo de instalação</strong> gerado aleatoriamente pelo SDK;</li>
   <li><strong>token/recibo da transação e status da assinatura</strong> (ativa, em período de teste, renovada, cancelada ou reembolsada);</li>
-  <li><strong>dados técnicos mínimos</strong> (versão do app, país da loja e moeda) para exibir preços corretos e garantir funcionamento.</li>
+  <li><strong>dados técnicos mínimos</strong> (versão do app, país da loja e moeda) para exibir preços corretos e garantir funcionamento;</li>
+  <li><strong>exibição da tela de planos:</strong> quando ela abre, o Aplicativo informa ao RevenueCat que foi mostrada e com qual conjunto de planos, o idioma do app e por qual botão ou tela você chegou (por exemplo, a tela inicial ou os Ajustes). Usamos isso para melhorar a oferta dos planos. Isso acontece <strong>em todos os países</strong>, inclusive naqueles em que a medição da seção 3.5 fica desligada.</li>
 </ul>
 <p>A política de privacidade do RevenueCat está disponível em <a href="https://www.revenuecat.com/privacy" rel="noopener">https://www.revenuecat.com/privacy</a> e a do Google em <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>.</p>
 
@@ -70,6 +72,25 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h3>3.4 E-mails de suporte</h3>
 <p>Se você entrar em contato por <strong>contato@clickpay.app.br</strong>, trataremos seu e-mail e o conteúdo da mensagem apenas para atender sua solicitação.</p>
 
+<h3>3.5 Medição de uso — Google Analytics para Firebase</h3>
+<p>O Velum inclui o SDK <strong>Google Analytics para Firebase</strong> (Firebase Analytics), fornecido pelo Google, para medir de forma agregada como o Aplicativo é usado.</p>
+<p><strong>Onde a medição fica desligada:</strong> o Aplicativo não tem tela de consentimento. Por isso a medição não é ativada quando o país do aparelho — lido do chip (SIM); na falta dele, da rede móvel; na falta desta, da região configurada no sistema — é um país do Espaço Econômico Europeu, o Reino Unido ou a Suíça, nem quando o país não pode ser determinado. Nesses casos nada é enviado ao Google Analytics.</p>
+<p>Nos demais casos, são enviados ao Google:</p>
+<ul>
+  <li>um <strong>identificador aleatório da instalação</strong> (ID da instância do app), criado pelo SDK, que não contém nome, e-mail nem telefone;</li>
+  <li><strong>eventos automáticos do SDK</strong>, como primeira abertura, sessões, visualizações de tela e atualização do app; se você fizer uma compra ou assinatura, o SDK também pode registrar o evento de compra com o identificador do produto e o preço;</li>
+  <li><strong>ações no Aplicativo:</strong> terminar a apresentação inicial; voltar no dia seguinte ao primeiro uso; abrir um capítulo ou a aba de leitura pela primeira vez; abrir um capítulo (sem dizer qual); abrir um estudo de versículo (sem dizer qual, e com quantos estudos grátis sobraram no dia); chegar ao limite diário de estudos; compartilhar um cartão como imagem (com ou sem a assinatura Velum); e pedir para adicionar o widget;</li>
+  <li><strong>ações na tela de planos:</strong> ver a tela, por onde você chegou a ela e se já tem o Velum Plus; começar, concluir, cancelar ou ter erro em uma compra (com o plano e, na compra concluída, se havia período grátis); trocar de plano; e restaurar compras (com o resultado);</li>
+  <li><strong>seu plano Velum Plus</strong> (ou nenhum) e o <strong>idioma do app</strong>;</li>
+  <li><strong>dados técnicos:</strong> modelo do aparelho, versão do Android, versão do app, idioma e país/região aproximada, que o Google deriva do endereço IP. Nós não recebemos o endereço IP.</li>
+</ul>
+<p><strong>O que nunca é enviado:</strong> quais livros, capítulos ou versículos você lê; seus destaques, favoritos e anotações; o que você busca; seu foco espiritual; seu nome ou e-mail.</p>
+<p><strong>ID de publicidade:</strong> não é coletado. A permissão <code>AD_ID</code> é removida do Aplicativo e a coleta do ID de publicidade pelo SDK está desativada. Onde a medição está ativa, o Aplicativo informa ao Google que são permitidos o armazenamento para análise e para publicidade e o envio de dados do usuário ao Google para publicidade, e que <strong>não</strong> é permitido usar os dados para personalizar anúncios. Onde a medição fica desligada, tudo isso é negado.</p>
+<p><strong>Finalidades:</strong> (a) entender, de forma agregada, como as pessoas que instalam o Aplicativo o utilizam e como a oferta dos planos funciona; (b) medir o resultado das nossas próprias campanhas de instalação no Google Ads, por meio de contagens agregadas de conversões. O Velum continua sem exibir anúncios e não vendemos esses dados.</p>
+<p><strong>Base legal:</strong> legítimo interesse (LGPD art. 7º, IX), com direito de oposição.</p>
+<p><strong>Como se opor:</strong> o Aplicativo não tem um botão para desligar a medição. Você pode se opor a esse tratamento pelo e-mail <strong>contato@clickpay.app.br</strong>. Os dados não trazem nome nem e-mail, então podemos precisar pedir detalhes para encontrá-los. Desinstalar o Aplicativo ou limpar os dados dele nas configurações do Android apaga o identificador guardado no aparelho.</p>
+<p>Política do Google: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a> · Dados coletados pelo SDK do Google Analytics para Firebase: <a href="https://support.google.com/analytics/answer/11582702" rel="noopener">https://support.google.com/analytics/answer/11582702</a>.</p>
+
 <h2>4. Bases legais e finalidades</h2>
 <div class="t">
 <table>
@@ -78,8 +99,10 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
   </thead>
   <tbody>
     <tr><td>Recibo de compra, status da assinatura e ID anônimo</td><td>Liberar e restaurar recursos do Velum Plus e prevenir fraude</td><td>Execução de contrato (LGPD art. 7º, V / GDPR art. 6(1)(b))</td></tr>
+    <tr><td>Exibição da tela de planos, idioma do app e origem do acesso (RevenueCat)</td><td>Melhorar a oferta dos planos do Velum Plus</td><td>Legítimo interesse (LGPD art. 7º, IX / GDPR art. 6(1)(f)), com direito de oposição</td></tr>
     <tr><td>Registros fiscais de pedidos (Google Play)</td><td>Cumprimento de obrigações fiscais e contábeis</td><td>Obrigação legal (LGPD art. 7º, II / GDPR art. 6(1)(c))</td></tr>
     <tr><td>E-mails de suporte enviados por você</td><td>Responder dúvidas, reembolsos e direitos de titulares</td><td>Execução de contrato / Legítimo interesse (LGPD art. 7º, V e IX)</td></tr>
+    <tr><td>Identificador aleatório da instalação, eventos de uso e dados técnicos (Google Analytics para Firebase)</td><td>Medir de forma agregada o uso do Aplicativo e o resultado das nossas campanhas de instalação no Google Ads</td><td>Legítimo interesse (LGPD art. 7º, IX), com direito de oposição. Não coletado no Espaço Econômico Europeu, no Reino Unido nem na Suíça</td></tr>
   </tbody>
 </table>
 </div>
@@ -88,34 +111,37 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h2>5. Com quem compartilhamos</h2>
 <ul>
   <li><strong>Google LLC (Google Play):</strong> processamento de pagamentos, assinaturas, reembolsos e distribuição do aplicativo;</li>
-  <li><strong>RevenueCat, Inc.:</strong> validação de recibos e sincronização de status de assinatura;</li>
+  <li><strong>Google LLC (Google Analytics para Firebase e Google Ads):</strong> medição de uso e contagem agregada de conversões das nossas campanhas de instalação, com os dados descritos na seção 3.5;</li>
+  <li><strong>RevenueCat, Inc.:</strong> validação de recibos, sincronização de status de assinatura e registro da exibição da tela de planos (seção 3.2);</li>
   <li><strong>Autoridades competentes:</strong> apenas mediante obrigação legal ou ordem judicial.</li>
 </ul>
 
 <h2>6. Transferência internacional</h2>
-<p>Google e RevenueCat podem processar dados técnicos de validação de compra fora do Brasil (inclusive nos Estados Unidos), sob salvaguardas legais como cláusulas contratuais-padrão (LGPD art. 33 e GDPR capítulo V).</p>
+<p>Google e RevenueCat podem processar os dados da seção 3.2, e o Google os dados de medição de uso da seção 3.5, fora do Brasil (inclusive nos Estados Unidos), sob salvaguardas legais como cláusulas contratuais-padrão (LGPD art. 33 e GDPR capítulo V).</p>
 
 <h2>7. Retenção de dados</h2>
 <ul>
   <li><strong>Dados locais no aparelho:</strong> permanecem até você limpar o armazenamento do app nas configurações do Android ou desinstalá-lo.</li>
   <li><strong>Registros de compra e validação (Google Play / RevenueCat):</strong> mantidos enquanto a assinatura estiver ativa e pelos prazos legais/fiscais aplicáveis.</li>
+  <li><strong>Dados de medição de uso (Google Analytics para Firebase):</strong> os eventos são mantidos pelo Google por 2 meses, e os dados ligados ao identificador da instalação, por até 14 meses depois do último uso do Aplicativo. Relatórios agregados, sem identificador, podem ser mantidos por mais tempo.</li>
   <li><strong>E-mails de suporte:</strong> até 12 meses após o encerramento do atendimento.</li>
 </ul>
 
 <h2>8. Seus direitos e exclusão de dados</h2>
-<p>Você tem direito a confirmação de tratamento, acesso, correção, eliminação, portabilidade e informações sobre compartilhamento (LGPD art. 18; GDPR arts. 15–22; leis estaduais dos EUA).</p>
+<p>Você tem direito a confirmação de tratamento, acesso, correção, eliminação, portabilidade, oposição e informações sobre compartilhamento (LGPD art. 18; GDPR arts. 15–22; leis estaduais dos EUA).</p>
 <ol>
   <li><strong>Apagar dados locais:</strong> acesse <em>Configurações do Android › Apps › Velum › Armazenamento › Limpar dados</em> ou desinstale o aplicativo.</li>
   <li><strong>Cancelar assinatura:</strong> gerencie diretamente em <em>Google Play › Perfil › Pagamentos e assinaturas › Assinaturas</em>.</li>
   <li><strong>Solicitar exclusão de identificador anônimo ou dados de suporte:</strong> envie um e-mail para <strong>contato@clickpay.app.br</strong>. Responderemos em até 15 dias.</li>
+  <li><strong>Opor-se à medição de uso (seção 3.5) ou ao registro da tela de planos (seção 3.2), ou pedir a exclusão desses dados:</strong> envie um e-mail para <strong>contato@clickpay.app.br</strong>. Limpar os dados do app ou desinstalá-lo apaga o identificador de medição guardado no aparelho.</li>
 </ol>
 <p>Você também pode acionar a <strong>ANPD</strong> (<a href="https://www.gov.br/anpd" rel="noopener">https://www.gov.br/anpd</a>) ou a autoridade de proteção de dados do seu país.</p>
 
 <h2>9. Crianças e adolescentes</h2>
-<p>O Velum oferece conteúdo bíblico adequado a todas as idades, sem anúncios, sem coleta de dados pessoais identificáveis e sem chats públicos com desconhecidos. Em conformidade com o Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025), LGPD art. 14 e COPPA, não coletamos conscientemente dados pessoais de menores de 13 anos. Compras no Google Play realizadas por menores devem contar com autorização do responsável legal.</p>
+<p>O Velum oferece conteúdo bíblico adequado a todas as idades, sem anúncios e sem chats públicos com desconhecidos. O Aplicativo não pede nome, e-mail, telefone nem idade; por isso não sabemos a idade de quem usa o aparelho, e a medição de uso da seção 3.5 funciona independentemente da idade de quem usa. Esses dados não são usados para personalizar anúncios. Em atenção ao Estatuto Digital da Criança e do Adolescente (Lei 15.211/2025), à LGPD art. 14 e à COPPA, não coletamos conscientemente dados que identifiquem diretamente menores de 13 anos, como nome, e-mail ou telefone. O responsável legal pode se opor à medição pelo e-mail <strong>contato@clickpay.app.br</strong>. Compras no Google Play realizadas por menores devem contar com autorização do responsável legal.</p>
 
 <h2>10. Segurança e alterações</h2>
-<p>Toda comunicação com Google Play e RevenueCat é criptografada em trânsito via HTTPS/TLS. Podemos atualizar esta política caso novos recursos (como sincronização em nuvem ou estudo por IA online) sejam introduzidos; a data de vigência no topo será sempre atualizada.</p>
+<p>Toda comunicação com Google Play, Google Analytics para Firebase e RevenueCat é criptografada em trânsito via HTTPS/TLS. Podemos atualizar esta política caso novos recursos (como sincronização em nuvem ou estudo por IA online) sejam introduzidos; a data de vigência no topo será sempre atualizada.</p>
 
 <footer>
   © 2026 ClickPay Tecnologia Ltda. (RivooStudios) · CNPJ 61.494.044/0001-00 · <a href="../termos/velum.html">Termos de Uso</a> · <a href="../velum/">Página do Velum</a>

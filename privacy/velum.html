@@ -31,7 +31,7 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 </nav>
 
 <h1>Privacy Policy — Velum</h1>
-<p><strong>Effective date:</strong> December 11, 2026 · <strong>Version:</strong> 1.0 · <strong>Android Package:</strong> <code>app.velum.bible</code></p>
+<p><strong>Effective date:</strong> December 24, 2026 · <strong>Version:</strong> 1.2 · <strong>Android Package:</strong> <code>app.velum.bible</code></p>
 
 <p>This Privacy Policy explains what information <strong>Velum: Offline Holy Bible</strong> (the "App") handles, why, who we share it with, and how you can exercise your privacy rights. It applies to the Android application distributed via Google Play.</p>
 
@@ -42,10 +42,11 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h2>2. Plain-Language Summary</h2>
 <div class="box">
 <ul>
-  <li><strong>Zero Ads:</strong> Velum contains no banner ads, video ads, or third-party ad tracking SDKs.</li>
+  <li><strong>Zero Ads:</strong> Velum contains no banner ads, no video ads, and no ad network SDK.</li>
   <li><strong>No Account Required:</strong> Read all 66 Bible books in English, Portuguese, and Spanish <strong>100% offline</strong> without providing your name, email, or phone number.</li>
-  <li><strong>Local-First Study Data:</strong> Your highlights, bookmarks, personal notes, reading progress, and theme preferences stay strictly on your Android device.</li>
-  <li><strong>Optional Subscriptions (Velum Plus):</strong> Purchases are processed securely by <strong>Google Play Billing</strong> and validated using <strong>RevenueCat</strong>. We never see your credit card or banking information.</li>
+  <li><strong>Local-First Study Data:</strong> Your highlights, bookmarks, personal notes, reading progress, spiritual focus, and theme preferences stay on your Android device. The only preference sent elsewhere is the app language (sections 3.2 and 3.5).</li>
+  <li><strong>Optional Subscriptions (Velum Plus):</strong> Purchases are processed securely by <strong>Google Play Billing</strong> and validated using <strong>RevenueCat</strong>. We never see your credit card or banking information. When the plans screen opens, RevenueCat is also told, in every country (section 3.2).</li>
+  <li><strong>Usage measurement without content:</strong> outside the European Economic Area, the United Kingdom and Switzerland, Velum sends <strong>Google Analytics for Firebase</strong> a random app-instance identifier, usage events that do not say what you read and technical device data, with no Advertising ID (section 3.5).</li>
   <li><strong>We never sell your personal data.</strong></li>
 </ul>
 </div>
@@ -53,14 +54,15 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h2>3. Information We Process</h2>
 
 <h3>3.1 Information Stored Only on Your Device</h3>
-<p>Highlights, bookmarks, personal reflections, last read chapter, font/theme preferences, and language selection are saved locally on your device (<code>SharedPreferences</code> and local SQLite storage). We do not upload your reading history or notes to our servers. If Android Auto Backup is enabled on your Google account, Android may back up local data under your personal Google account settings.</p>
+<p>Highlights, bookmarks, personal reflections, last read chapter, spiritual focus, font/theme preferences, and language selection are saved locally on your device (<code>SharedPreferences</code> and local SQLite storage). We do not upload this data to our servers, and we do not send it to RevenueCat or Google Analytics; the only exception is the app language, as described in sections 3.2 and 3.5. If Android Auto Backup is enabled on your Google account, Android may back up local data under your personal Google account settings.</p>
 
 <h3>3.2 Subscriptions &amp; Purchases — Google Play Billing &amp; RevenueCat</h3>
-<p>If you subscribe to <strong>Velum Plus</strong> (<code>velum_plus_annual</code>, <code>velum_plus_monthly</code>, or <code>velum_plus_lifetime</code>), payment is handled by Google Play. We use <strong>RevenueCat</strong> solely to validate purchase receipts, prevent fraud, and enable restoring purchases across reinstalls. RevenueCat processes:</p>
+<p>If you subscribe to <strong>Velum Plus</strong> (<code>velum_plus_annual</code>, <code>velum_plus_monthly</code>, or <code>velum_plus_lifetime</code>), payment is handled by Google Play. We use <strong>RevenueCat</strong> to validate purchase receipts, prevent fraud, enable restoring purchases across reinstalls, and improve how the plans are offered. RevenueCat processes:</p>
 <ul>
   <li>a randomly generated <strong>anonymous app user ID</strong>;</li>
   <li><strong>purchase tokens and entitlement status</strong> (active, trial, renewed, canceled, or refunded);</li>
-  <li>minimal technical metadata (app version, store region/currency) required to display accurate local pricing.</li>
+  <li>minimal technical metadata (app version, store region/currency) required to display accurate local pricing;</li>
+  <li><strong>plans screen views:</strong> when the plans screen opens, the App tells RevenueCat that it was shown and with which set of plans, your app language, and which button or screen you opened it from (for example, the home screen or Settings). We use this to improve how the plans are offered. This happens <strong>in every country</strong>, including those where the measurement in section 3.5 stays off.</li>
 </ul>
 <p>See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's Privacy Policy</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
 
@@ -70,6 +72,25 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
 <h3>3.4 Support Emails</h3>
 <p>If you contact <strong>contato@clickpay.app.br</strong>, we use your email address and message only to resolve your request.</p>
 
+<h3>3.5 Usage Measurement — Google Analytics for Firebase</h3>
+<p>Velum includes the <strong>Google Analytics for Firebase</strong> SDK (Firebase Analytics), provided by Google, to measure in aggregate how the App is used.</p>
+<p><strong>Where measurement stays off:</strong> the App has no consent screen. For that reason measurement is not turned on when the device's country — read from the SIM card; if there is none, from the mobile network; if there is none, from the region set in the system — is in the European Economic Area, the United Kingdom or Switzerland, or when the country cannot be determined. In those cases nothing is sent to Google Analytics.</p>
+<p>In all other cases, the following is sent to Google:</p>
+<ul>
+  <li>a <strong>random app-instance identifier</strong> created by the SDK, which contains no name, email or phone number;</li>
+  <li><strong>automatic SDK events</strong>, such as first open, sessions, screen views and app updates; if you make a purchase or subscribe, the SDK may also record the purchase event with the product identifier and price;</li>
+  <li><strong>actions in the App:</strong> finishing the introduction; coming back on the day after the first use; opening a chapter or the reading tab for the first time; opening a chapter (not which one); opening a verse study (not which one, and how many free studies are left that day); reaching the daily study limit; sharing a verse card as an image (with or without the Velum signature); and asking to add the widget;</li>
+  <li><strong>actions on the plans screen:</strong> seeing it, where you opened it from and whether you already have Velum Plus; starting, completing, cancelling or failing a purchase (with the plan and, for a completed one, whether it had a free trial); changing plans; and restoring purchases (with the result);</li>
+  <li><strong>your Velum Plus plan</strong> (or none) and your <strong>app language</strong>;</li>
+  <li><strong>technical data:</strong> device model, Android version, app version, language, and country/approximate region, which Google derives from the IP address. We do not receive the IP address.</li>
+</ul>
+<p><strong>What is never sent:</strong> which books, chapters or verses you read; your highlights, bookmarks or notes; what you search for; your spiritual focus; your name or email.</p>
+<p><strong>Advertising ID:</strong> not collected. The <code>AD_ID</code> permission is removed from the App and the SDK's Advertising ID collection is disabled. Where measurement is on, the App tells Google that storage for analytics and for advertising, and the sending of user data to Google for advertising, are allowed, and that using the data to personalise ads is <strong>not</strong> allowed. Where measurement stays off, all of these are denied.</p>
+<p><strong>Purposes:</strong> (a) to understand, in aggregate, how people who install the App use it and how the plans offer performs; (b) to measure the result of our own install campaigns on Google Ads, through aggregate conversion counts. Velum still shows no ads, and we do not sell this data.</p>
+<p><strong>Legal basis:</strong> legitimate interest (LGPD art. 7, IX), with the right to object. This data is not collected in the European Economic Area, the United Kingdom or Switzerland, as described above.</p>
+<p><strong>How to object:</strong> the App has no switch to turn measurement off. You can object to this processing by emailing <strong>contato@clickpay.app.br</strong>. The data carries no name or email, so we may need to ask you for details to find it. Uninstalling the App or clearing its data in Android Settings deletes the identifier stored on the device.</p>
+<p>See <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://support.google.com/analytics/answer/11582702" rel="noopener">the data collected by the Google Analytics for Firebase SDK</a>.</p>
+
 <h2>4. Legal Bases &amp; Purposes</h2>
 <div class="t">
 <table>
@@ -78,27 +99,30 @@ footer{margin-top:3em;padding-top:16px;border-top:1px solid var(--border);font-s
   </thead>
   <tbody>
     <tr><td>Purchase token, subscription status &amp; anonymous ID</td><td>Unlock/restore Velum Plus features and prevent fraud</td><td>Contract performance (GDPR art. 6(1)(b) / LGPD art. 7, V)</td></tr>
+    <tr><td>Plans screen views, app language &amp; where it was opened from (RevenueCat)</td><td>Improve how the Velum Plus plans are offered</td><td>Legitimate interest (GDPR art. 6(1)(f) / LGPD art. 7, IX), with the right to object</td></tr>
     <tr><td>Order &amp; tax records (Google Play)</td><td>Statutory accounting and tax compliance</td><td>Legal obligation (GDPR art. 6(1)(c) / LGPD art. 7, II)</td></tr>
     <tr><td>Support correspondence</td><td>Answer questions and process privacy requests</td><td>Contract / Legitimate interest</td></tr>
+    <tr><td>Random app-instance identifier, usage events &amp; technical data (Google Analytics for Firebase)</td><td>Measure in aggregate how the App is used and the result of our own install campaigns on Google Ads</td><td>Legitimate interest (LGPD art. 7, IX), with the right to object. Not collected in the European Economic Area, the United Kingdom or Switzerland</td></tr>
   </tbody>
 </table>
 </div>
 
 <h2>5. Sharing &amp; International Transfers</h2>
-<p>We only share technical purchase-validation data with <strong>Google LLC</strong> (Google Play) and <strong>RevenueCat, Inc.</strong>, or with authorities when legally required. Cross-border transfers (e.g., to the United States) rely on recognized safeguards such as Standard Contractual Clauses.</p>
+<p>We share technical purchase-validation data with <strong>Google LLC</strong> (Google Play) and <strong>RevenueCat, Inc.</strong>, the plans screen data described in section 3.2 with <strong>RevenueCat, Inc.</strong>, and the usage measurement data described in section 3.5 with <strong>Google LLC</strong> (Google Analytics for Firebase and Google Ads). We share data with authorities only when legally required. Cross-border transfers (e.g., to the United States) rely on recognized safeguards such as Standard Contractual Clauses.</p>
 
 <h2>6. Retention &amp; Your Rights</h2>
 <ul>
   <li><strong>Local data:</strong> Clear anytime via <em>Android Settings › Apps › Velum › Storage › Clear Data</em> or by uninstalling the App.</li>
+  <li><strong>Usage measurement data (Google Analytics for Firebase):</strong> Google keeps events for 2 months, and data linked to the app-instance identifier for up to 14 months after you last use the App. Aggregated reports, with no identifier, may be kept longer. Clearing local data or uninstalling deletes the measurement identifier stored on the device.</li>
   <li><strong>Manage or cancel subscriptions:</strong> Anytime in <em>Google Play › Profile › Payments &amp; subscriptions › Subscriptions</em>.</li>
-  <li><strong>Access or deletion requests (GDPR, CCPA/CPRA, LGPD):</strong> Email <strong>contato@clickpay.app.br</strong>. We respond within 15 days.</li>
+  <li><strong>Access, deletion or objection requests (GDPR, CCPA/CPRA, LGPD), including objection to usage measurement (section 3.5) or to the plans screen record (section 3.2):</strong> Email <strong>contato@clickpay.app.br</strong>. We respond within 15 days.</li>
 </ul>
 
 <h2>7. Children's Privacy</h2>
-<p>Velum is ad-free and does not knowingly collect personal information from children under 13 (or applicable digital consent age). In-app purchases by minors require parental/guardian authorization via Google Play.</p>
+<p>Velum is ad-free. The App does not ask for a name, email, phone number or age, so we do not know the age of the person using the device, and the usage measurement described in section 3.5 runs regardless of the user's age. This data is not used to personalise ads. We do not knowingly collect information that directly identifies children under 13 (or applicable digital consent age), such as a name, email or phone number. A parent or guardian can object to measurement by emailing <strong>contato@clickpay.app.br</strong>. In-app purchases by minors require parental/guardian authorization via Google Play.</p>
 
 <h2>8. Security &amp; Changes</h2>
-<p>All network traffic with Google Play and RevenueCat uses HTTPS/TLS encryption. We will update the effective date above whenever this policy is revised.</p>
+<p>All network traffic with Google Play, Google Analytics for Firebase and RevenueCat uses HTTPS/TLS encryption. We will update the effective date above whenever this policy is revised.</p>
 
 <footer>
   © 2026 ClickPay Tecnologia Ltda. (RivooStudios) · <a href="../terms/velum.html">Terms of Use</a> · <a href="../velum/">Velum Home</a>
